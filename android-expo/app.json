@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "BQQU Smart",
+    "slug": "bqqu-smart-oromia",
+    "version": "18.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "assets/webapp/**",
+      "assets/db/**"
+    ],
+    "android": {
+      "package": "org.bqqu.smart.oromia",
+      "versionCode": 18,
+      "allowBackup": false,
+      "usesCleartextTraffic": false,
+      "adaptiveIcon": {
+        "backgroundColor": "#0F2942"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-secure-store"
+    ]
+  }
+}

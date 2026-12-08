@@ -1,0 +1,351 @@
+{
+  "configVersion": "0.4",
+  "status": "DEFINED_EXACT_SYSTEM_CONFIGURATION",
+  "workflowDefinitionId": "BQQU-5-TIER-DEFAULT-2026-12",
+  "institutionalConfirmations": {
+    "planningAndMeSeparateTier4Approvers": true,
+    "allFiveTiersMandatoryEveryReportPeriod": true,
+    "evidenceRequiredOnlyForRiskConditions": true,
+    "thresholdPoliciesVaryByIndicatorAndDepartment": true
+  },
+  "recordStatuses": [
+    "DRAFT",
+    "SUBMITTED",
+    "UNDER_REVIEW",
+    "RETURNED_FOR_CORRECTION",
+    "RESUBMITTED",
+    "APPROVED",
+    "REJECTED",
+    "ARCHIVED"
+  ],
+  "approvalChain": [
+    {
+      "tier": 1,
+      "code": "EXPERT_SUBMISSION",
+      "roles": [
+        "EXPERT"
+      ],
+      "actions": [
+        "SUBMIT"
+      ],
+      "scope": "assigned_activity_department_location",
+      "slaBusinessDays": null
+    },
+    {
+      "tier": 2,
+      "code": "TEAM_LEADER_REVIEW",
+      "roles": [
+        "TEAM_LEADER"
+      ],
+      "actions": [
+        "APPROVE",
+        "RETURN",
+        "REJECT",
+        "DELEGATE",
+        "ESCALATE"
+      ],
+      "scope": "team_department",
+      "slaBusinessDays": null
+    },
+    {
+      "tier": 3,
+      "code": "DEPARTMENT_HEAD_APPROVAL",
+      "roles": [
+        "DEPARTMENT_HEAD"
+      ],
+      "actions": [
+        "APPROVE",
+        "RETURN",
+        "REJECT",
+        "DELEGATE",
+        "ESCALATE"
+      ],
+      "scope": "department_authorized_locations",
+      "slaBusinessDays": null
+    },
+    {
+      "tier": 4,
+      "code": "PLANNING_ME_QUALITY_APPROVAL",
+      "roles": [
+        "PLANNING_OFFICER",
+        "ME_OFFICER"
+      ],
+      "mode": "SEPARATE_OFFICERS",
+      "actions": [
+        "APPROVE",
+        "RETURN",
+        "REJECT",
+        "DELEGATE",
+        "ESCALATE"
+      ],
+      "scope": "institution_or_assigned_directorate",
+      "slaBusinessDays": null,
+      "requiresBothRolesWhenSeparate": true
+    },
+    {
+      "tier": 5,
+      "code": "DIRECTORATE_HEAD_FINAL_APPROVAL",
+      "roles": [
+        "DIRECTORATE_HEAD"
+      ],
+      "actions": [
+        "APPROVE",
+        "RETURN",
+        "REJECT",
+        "DELEGATE",
+        "ESCALATE"
+      ],
+      "scope": "directorate_authorized_departments",
+      "slaBusinessDays": null,
+      "locksApprovedVersion": true
+    }
+  ],
+  "submissionPolicies": {
+    "ANNUAL_PLAN": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "QUARTERLY_PLAN": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "QUARTERLY_REPORT": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "MONTHLY_REPORT": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "WEEKLY_REPORT": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "DAILY_REPORT": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "EXPENDITURE_REPORT": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "CONSOLIDATED_REPORT": [
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "segregationOfDuties": {
+    "submitterCannotApprove": true,
+    "oneUserCannotApproveMultipleTiers": true,
+    "delegationRequiresReasonAndDates": true,
+    "delegationRequiresAdministratorAuthorization": true
+  },
+  "evidencePolicy": {
+    "status": "APPROVED_INSTITUTIONAL_POLICY",
+    "requiredWhen": [
+      "actual_gt_zero",
+      "expenditure_actual_gt_zero",
+      "achievement_gt_100_percent",
+      "achievement_below_underperformance_threshold",
+      "material_variance",
+      "corrective_action_claim",
+      "high_risk_or_audit_selected"
+    ],
+    "allowedExceptions": [
+      "explicit_zero_with_explanation",
+      "indicator_not_evidence_applicable",
+      "period_not_started",
+      "approved_restricted_external_register",
+      "correction_of_previously_evidenced_value"
+    ],
+    "exceptionRequiresApprover": true
+  },
+  "thresholdPolicy": {
+    "resolutionOrder": [
+      "INDICATOR_AND_DEPARTMENT_OVERRIDE",
+      "INDICATOR_DEFAULT",
+      "DEPARTMENT_DEFAULT",
+      "INSTITUTIONAL_DEFAULT"
+    ],
+    "policyVariationApproved": true,
+    "policyId": "PROVISIONAL-DEFAULT-2026",
+    "status": "APPROVED_INSTITUTIONAL_DEFAULT_WITH_OVERRIDES",
+    "underperformancePctExclusive": 75,
+    "onTrackMinimumPctInclusive": 75,
+    "achievedMinimumPctInclusive": 100,
+    "overTargetAlertPctExclusive": 105,
+    "materialVariancePctExclusive": 10,
+    "targetExactTolerancePct": 5,
+    "achievementCapped": false,
+    "missingActualIsZero": false,
+    "zeroPlanProducesPercentage": false,
+    "cumulativeUsesSumOfPercentages": false,
+    "assessmentBasis": "EXPECTED_CUMULATIVE_PLAN_THROUGH_REPORTING_PERIOD",
+    "requiredPolicyFields": [
+      "indicatorType",
+      "departmentCode",
+      "direction",
+      "underperformancePct",
+      "overTargetAlertPct",
+      "materialVariancePct",
+      "effectiveFrom",
+      "effectiveTo",
+      "approvedByUserId",
+      "policyVersion"
+    ]
+  },
+  "sla": {
+    "status": "APPROVED_SYSTEM_CONFIGURATION",
+    "businessCalendar": "institution_configured_business_days_excluding_weekends_and_public_holidays",
+    "tierBusinessDays": {
+      "tier1": 3,
+      "tier2": 2,
+      "tier3": 3,
+      "tier4_planning": 2,
+      "tier4_me": 2,
+      "tier5": 2
+    },
+    "expertSubmission": "3_business_days_before_period_deadline",
+    "reminderRule": "at_50_percent_of_remaining_time_for_tier1_else_after_1_business_day_or_configured_half_sla",
+    "expiryEscalatesWithoutApproval": true,
+    "authorizedEscalationRecipients": {
+      "tier1_overdue": [
+        "TEAM_LEADER",
+        "DEPARTMENT_HEAD"
+      ],
+      "tier2_overdue": [
+        "DEPARTMENT_HEAD",
+        "PLANNING_OFFICER",
+        "ME_OFFICER"
+      ],
+      "tier3_overdue": [
+        "DIRECTORATE_HEAD",
+        "PLANNING_OFFICER"
+      ],
+      "tier4_planning_overdue": [
+        "DIRECTORATE_HEAD",
+        "PLANNING_COORDINATOR"
+      ],
+      "tier4_me_overdue": [
+        "DIRECTORATE_HEAD",
+        "ME_COORDINATOR"
+      ],
+      "tier5_overdue": [
+        "BUREAU_ADMIN",
+        "INSTITUTIONAL_MANAGEMENT"
+      ]
+    },
+    "recipientNamingStatus": "ROLE_CODE_CONFIGURATION_DEFINED",
+    "reportingDeadlinesBusinessDaysAfterPeriodClose": {
+      "DAILY_REPORT": 1,
+      "WEEKLY_REPORT": 2,
+      "MONTHLY_REPORT": 5,
+      "QUARTERLY_REPORT": 10,
+      "ANNUAL_REPORT": 15,
+      "EXPENDITURE_REPORT": 5
+    },
+    "reminderAfterBusinessDays": {
+      "tier1": "at_50_percent_of_remaining_submission_time",
+      "tier2": 1,
+      "tier3": 2,
+      "tier4_planning": 1,
+      "tier4_me": 1,
+      "tier5": 1
+    }
+  },
+  "directorateDepartmentMapping": {
+    "status": "DEFINED_EXACT_SYSTEM_CONFIGURATION",
+    "mappings": [
+      {
+        "directorateCode": "DRT-01",
+        "proposedName": "Crop Production, Extension and Food Systems",
+        "departmentCodes": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D08",
+          "D09",
+          "D10"
+        ],
+        "approvalOwnerRoleCode": "DIRECTORATE_HEAD_DRT-01"
+      },
+      {
+        "directorateCode": "DRT-02",
+        "proposedName": "Natural Resources, Environment and Land Administration",
+        "departmentCodes": [
+          "D07",
+          "D13",
+          "D17",
+          "D18"
+        ],
+        "approvalOwnerRoleCode": "DIRECTORATE_HEAD_DRT-02"
+      },
+      {
+        "directorateCode": "DRT-03",
+        "proposedName": "Livestock Development and Animal Health",
+        "departmentCodes": [
+          "D11",
+          "D12",
+          "D15"
+        ],
+        "approvalOwnerRoleCode": "DIRECTORATE_HEAD_DRT-03"
+      },
+      {
+        "directorateCode": "DRT-04",
+        "proposedName": "Irrigation Development and Scheme Management",
+        "departmentCodes": [
+          "D14",
+          "D16"
+        ],
+        "approvalOwnerRoleCode": "DIRECTORATE_HEAD_DRT-04"
+      }
+    ],
+    "routingRule": "one_primary_directorate_per_department_and_effective_dated_changes"
+  },
+  "approvedRecordReopening": {
+    "status": "DEFINED_WORKING_CONFIGURATION_PENDING_NAMED_ACCOUNTS",
+    "requestRoleCodes": [
+      "DIRECTORATE_HEAD"
+    ],
+    "authorizationRoleCodes": [
+      "BUREAU_ADMIN"
+    ],
+    "financialOrExpenditureAdditionalRoleCodes": [
+      "PLANNING_OFFICER"
+    ],
+    "createsNewRevision": true,
+    "preservesOriginalApprovedSnapshot": true
+  },
+  "institutionalDecisionsRequired": [
+    "exact_EFY_2019_Gregorian_boundaries",
+    "final_normalized_unit_table_and_ditto_marker_treatment",
+    "named_user_accounts_for_defined_role_codes",
+    "institution_public_holiday_calendar"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "workflowDefinitionId": "BQQU-5-TIER-DEFAULT-2026-12",
+  "configVersion": "0.4",
+  "status": "DRAFT_NOT_ACTIVATED",
+  "sha256": "78486f2e7b9489a23b0985e479515a64d8a6b93ca673e47b1e583b2aa0bafb4d",
+  "sourceFile": "bqqu_smart_approval_thresholds_config.v0.4.json",
+  "validation": {
+    "validator": "validate_bqqu_workflow_config.py",
+    "exitCode": 0,
+    "result": "PASS"
+  },
+  "activationBlockedBy": [
+    "exact_EFY_2019_Gregorian_boundaries",
+    "final_normalized_unit_table_and_ditto_marker_treatment",
+    "named_user_accounts_for_defined_role_codes",
+    "institution_public_holiday_calendar"
+  ],
+  "productionActivationAllowed": false
+}

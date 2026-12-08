@@ -1,0 +1,112 @@
+{
+  "policyVersion": "0.1",
+  "status": "DRAFT_REQUIRES_INSTITUTIONAL_APPROVAL",
+  "policyId": "BQQU-POST-CLOSURE-REOPEN-2026",
+  "coreRules": {
+    "originalApprovedVersionImmutable": true,
+    "reopeningCreatesNewRevision": true,
+    "priorApprovalsCarryForward": false,
+    "reopenDoesNotAutoApprove": true,
+    "affectedConsolidationsMarkedStale": true,
+    "directUnlockAllowed": false
+  },
+  "authorization": {
+    "requestRoles": [
+      "EXPERT",
+      "TEAM_LEADER",
+      "DEPARTMENT_HEAD",
+      "DIRECTORATE_HEAD"
+    ],
+    "sponsorRole": "DIRECTORATE_HEAD",
+    "finalAuthorizationRole": "BUREAU_ADMIN",
+    "planningImpactRequires": [
+      "PLANNING_OFFICER"
+    ],
+    "performanceImpactRequires": [
+      "ME_OFFICER"
+    ],
+    "financialOrExpenditureImpactRequires": [
+      "PLANNING_OFFICER"
+    ],
+    "financialExternalLedgerRequires": [
+      "FINANCE_AUTHORITY"
+    ],
+    "auditRole": "AUDITOR",
+    "submitterCannotAuthorize": true,
+    "previousApproverConflictBlocked": true
+  },
+  "eligibleReasons": [
+    "DATA_ENTRY_ERROR",
+    "INCORRECT_ACTIVITY_LOCATION_PERIOD_LINK",
+    "FORMULA_OR_ARITHMETIC_DEFECT",
+    "DUPLICATE_OR_OMITTED_TRANSACTION",
+    "VERIFIED_EVIDENCE_CORRECTION",
+    "APPROVED_HIERARCHY_OR_UNIT_CHANGE",
+    "AUTHORIZED_LEDGER_CORRECTION",
+    "LEGAL_AUDIT_OR_MANAGEMENT_DIRECTIVE",
+    "OFFLINE_SYNC_CONFLICT",
+    "AUTHORITATIVE_SOURCE_RECONCILIATION"
+  ],
+  "prohibitedReasons": [
+    "IMPROVE_PERFORMANCE_SCORE",
+    "REMOVE_UNDERPERFORMANCE_WITHOUT_FACTUAL_CORRECTION",
+    "AVOID_EVIDENCE_REQUIREMENT",
+    "BYPASS_REJECTED_APPROVAL",
+    "CHANGE_TARGET_AFTER_RESULT_WITHOUT_PLAN_REVISION",
+    "CONCEAL_OVERSPEND",
+    "ALTER_AUDIT_FINDING",
+    "ERASE_APPROVAL_HISTORY"
+  ],
+  "correctionWindow": {
+    "defaultMaximumBusinessDays": 10,
+    "maximumExtensions": 1,
+    "maximumExtensionBusinessDays": 5,
+    "extensionAuthority": "BUREAU_ADMIN",
+    "expiryFreezesRevision": true,
+    "editableScopeRequired": true
+  },
+  "appeal": {
+    "allowed": true,
+    "deadlineBusinessDays": 5,
+    "reviewerCannotBeOriginalRejector": true,
+    "doesNotUnlockRecord": true,
+    "appealBody": "REQUIRES_INSTITUTIONAL_CONFIRMATION"
+  },
+  "procedure": [
+    "IDENTIFY_AND_FREEZE_ISSUE",
+    "SUBMIT_REOPEN_REQUEST",
+    "TEAM_LEADER_TECHNICAL_REVIEW",
+    "DEPARTMENT_HEAD_OPERATIONAL_REVIEW",
+    "DIRECTORATE_HEAD_SPONSORSHIP",
+    "PLANNING_ME_SPECIALIST_REVIEW",
+    "BUREAU_ADMINISTRATOR_DECISION",
+    "CREATE_LIMITED_CORRECTION_REVISION",
+    "RECALCULATE_AND_REVALIDATE",
+    "RERUN_ALL_FIVE_APPROVAL_TIERS",
+    "CLOSE_CORRECTION_WINDOW",
+    "NOTIFY_AND_ARCHIVE"
+  ],
+  "statuses": [
+    "DRAFT",
+    "REOPEN_REQUESTED",
+    "UNDER_TEAM_REVIEW",
+    "UNDER_DEPARTMENT_REVIEW",
+    "UNDER_SPECIALIST_REVIEW",
+    "PENDING_BUREAU_AUTHORIZATION",
+    "REOPEN_WINDOW_AUTHORIZED",
+    "REVISION_IN_PROGRESS",
+    "RESUBMITTED_FOR_APPROVAL",
+    "APPROVED_CORRECTION",
+    "RETURNED_FOR_CLARIFICATION",
+    "REJECTED",
+    "CORRECTION_WINDOW_EXPIRED",
+    "CANCELLED",
+    "ARCHIVED"
+  ],
+  "pendingInstitutionalConfirmation": [
+    "official_role_names",
+    "finance_authority_co_signature_rule",
+    "official_appeal_body",
+    "correction_window_10_plus_5_business_day_limit"
+  ]
+}

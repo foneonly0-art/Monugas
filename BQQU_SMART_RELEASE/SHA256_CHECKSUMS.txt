@@ -1,0 +1,48 @@
+# BQQU SMART v18.2.0-offline — Verified SHA-256 Checksums
+# Generated: 2026-12-08T20:53:50Z
+# Note: Original Turn-1 Google Drive input hashes recorded prior to sandbox reboot:
+#   30f7bcb46760a1cb9ce0d1dab3aca4e210ce278dcd714aecaa5b6f8a85dde116  untitled (4).zip
+#   c55c62a090123b9f36a5f0713aedfdfe2204a9da817e768c55b99441dd02df2b  BQQU SMART Consolidated Android Upgrade Specification v1.0
+
+# --- Release Package Deliverables ---
+20ad9ac31fb75e92db9154df815c3217c8dd273c0e3beff33795cbfa0cb0755b  BQQU_SMART_RELEASE/bqqu-smart-v18.2.0-offline-release.apk
+4f03a685387667d9153f2e1bfd2828db74f1dd9dc57887c1c0be9f969c882fb0  BQQU_SMART_RELEASE/bqqu-smart-v18.2.0-offline-debug.apk
+c36e03b01977c86c2c6eccf3c4977279b697db1934ffc1ce3dcf39e946483a25  BQQU_SMART_RELEASE/bqqu-smart-v18.2.0-offline-source.tar.gz
+
+# --- Canonical SQLite Database & Pre-Migration Backup ---
+58db5b1bf2b10b6c1d359ca7e9b4a77099b476659a357d5b9aad453184df44e7  app/src/main/assets/db/bqqu_smart.sqlite
+54fbfd3881310885de77e1620d87063da40acf1c8f7637920d6f4476d1691f5d  /tmp/BQQU_SMART_BACKUP/bqqu_smart_v8_pre_mig009.sqlite
+
+# --- Native Android Host & Build Files ---
+a4957786c13577c3714bca796a86da3bd419efbe13be2d4f529c2bcaa5db3faf  build.gradle.kts
+f17b1488322af29c38ae69486d63c47d965c7faf8564a72b07c8f86c139024ff  settings.gradle.kts
+1f97d0c38fe66abaccfe2e2c28553bd6d360bd6e9f6b69dfb858d86d7cdbc3a5  app/build.gradle.kts
+9d6ad74c953f05d3388f7c45c8a100277e567c27a634ca602902bfc8085675f3  app/src/main/AndroidManifest.xml
+f6c67ccba067401378c6b8c440e6eda66f1883495991abf8564423d8b6089574  app/src/main/java/com/example/MainActivity.kt
+a71b49d380af8f3028a3d6556b42a0d283bd58a550d188c817d212e1e782a017  app/src/main/java/com/example/BqquDatabaseManager.kt
+19aad99b3192befb278483b401172bcbb81566ff9f5df3f25b5ec2947b95e4f1  app/src/main/java/com/example/BqquBackupManager.kt
+7d88bc90c74aec0bb9fd4c76682126fce5bbb286492a3aee09590cc41a7770b4  app/src/main/java/com/example/BqquKeystoreManager.kt
+f24f6128f1dbbf2a0b7ab8d77994216284bb197d80d0e488240402c4a89ff992  app/src/main/java/com/example/BqquWebViewSecurity.kt
+23da5371c3dd82e9bd414def14408fd4b0cb162d642bead4f11f2e7cd3d290a8  app/src/test/java/com/example/BqquOfflineHostTest.kt
+
+# --- Bundled Offline Web Application Assets ---
+16c303e5884c88aa67c9f6bb825d39984731032795dbf8b96ae52a29f22caf19  app/src/main/assets/webapp/index.html
+fc0a22c30409e34715bb6feaf25675d0ba41867c43ce208939540c835b4ed0e0  app/src/main/assets/webapp/assets/data-baseline-DLbCCkA2.js
+983d25e8eb38e41cc03f906f7fc125b738a88744677e3bb11b7a8f2dbdd606b6  app/src/main/assets/webapp/assets/index-CklJh0xd.js
+d7012a95b34be9671ee16c04d3bec7d227543dea8c914f02d9f775da6ca85894  app/src/main/assets/webapp/assets/index-ClXrErID.css
+6893d320c3653297bcaea9bfd9d519b0085f9d7087d73324bcc6866699237f70  app/src/main/assets/webapp/assets/index.es-GWG10kms.js
+25f4ffcf394f3c9da4accc605849a68be02e41599b0a02c1ba1b88c60d44228f  app/src/main/assets/webapp/assets/purify.es-B_dfWLHp.js
+a48dc314a578fa826f7bf2a99d74dd7a1459021e1a723eaf44bf290ec0e676d6  app/src/main/assets/webapp/assets/rolldown-runtime-BLXQ4ufn.js
+ee512fa4fb81b35d2384bcc7d3d0b02577534b3726c074a00078359cb73a679f  app/src/main/assets/webapp/assets/vendor-charts-C1bfPg7S.js
+10a80713412a365b29521f9e77853793a3177c8a4a81c43455641b7bac72007e  app/src/main/assets/webapp/assets/vendor-export-K3equJHn.js
+bbd9149ba27d6001273047cc5c74de883dafe017e590178c183ae06623b10ea4  app/src/main/assets/webapp/assets/vendor-gis-gUbK6oxG.js
+b8ebe35113d6ea0916deae8de62a3b720b9ca8a1a57b63ab474b8deb549c65c1  app/src/main/assets/webapp/assets/vendor-react-Uoj5nIe5.js
+
+# --- Key Web Config & Upgraded Modules ---
+726b135d190de47c80306f5b4f09501c0714f28c0ff855f8fd824fa3855b04fb  package.json
+ac53f198738b39782c8b62a5588f5d118228edea3d3d6454aba464c053fed2e5  vite.config.ts
+246fbccb9ee1040080712ec92c72e3adc932b1c01217d86e9f43f6fc4bb4131e  src/App.tsx
+1086beebe8a81c2346c6c4692d34b1a5e1902b5fe357b5563ac623842e983588  src/lib/backendClient.ts
+931fe8c629c6c31419c07aef9fb69e37791b49e477070a0af0a869e4a136aeaa  src/lib/offlineStorage.ts
+4c15d9629172cb6b33b40cce18bdb92fede9a613b74dc4402afb6cbe13ca199e  src/components/AuthGateScreen.tsx
+872f55411cf811cc28760e1a5252438de2e36d37293182873307d07e061c31bc  src/components/ManualConfigPanels.tsx

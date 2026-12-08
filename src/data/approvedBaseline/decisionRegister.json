@@ -1,0 +1,79 @@
+[
+  {
+    "decisionId": "DEC-001",
+    "decisionRequired": "Exact Gregorian boundaries for EFY 2019",
+    "decisionOwner": "Institutional finance/planning authority",
+    "status": "REQUIRES_INSTITUTIONAL_DECISION",
+    "implementationConstraint": "Working fiscal year starts July 2026; exact date mapping not to be inferred."
+  },
+  {
+    "decisionId": "DEC-002",
+    "decisionRequired": "Final normalized unit table and conversion rules",
+    "decisionOwner": "Relevant department heads / technical authority",
+    "status": "REQUIRES_INSTITUTIONAL_DECISION",
+    "implementationConstraint": "641 units require confirmation; no unit conversion may be activated without approval."
+  },
+  {
+    "decisionId": "DEC-003",
+    "decisionRequired": "Ditto marker (quotation mark) interpretation and inheritance",
+    "decisionOwner": "Relevant department heads / source-template owners",
+    "status": "REQUIRES_INSTITUTIONAL_DECISION",
+    "implementationConstraint": "Preserve literal source marker until approved interpretation."
+  },
+  {
+    "decisionId": "DEC-004",
+    "decisionRequired": "Meaning and carry-forward treatment of '>>' markers",
+    "decisionOwner": "Relevant department heads / source-template owners",
+    "status": "REQUIRES_INSTITUTIONAL_DECISION",
+    "implementationConstraint": "Preserve literal source marker until approved interpretation."
+  },
+  {
+    "decisionId": "DEC-005",
+    "decisionRequired": "Named user accounts for all required role codes",
+    "decisionOwner": "BQQU system administrator / HR authority",
+    "status": "REQUIRES_INSTITUTIONAL_DECISION",
+    "implementationConstraint": "Do not treat sample seed users as verified institutional approvers."
+  },
+  {
+    "decisionId": "DEC-006",
+    "decisionRequired": "Official institution public-holiday and non-working-day calendar",
+    "decisionOwner": "Institutional administration",
+    "status": "REQUIRES_INSTITUTIONAL_DECISION",
+    "implementationConstraint": "Business-day SLA dates cannot be finalized without this calendar."
+  },
+  {
+    "decisionId": "DEC-007",
+    "decisionRequired": "Official directorate names and signed D01-D18 ownership mapping",
+    "decisionOwner": "BQQU leadership / organizational authority",
+    "status": "REQUIRES_INSTITUTIONAL_DECISION",
+    "implementationConstraint": "Codes DRT-01..04 are configuration codes; do not invent official names."
+  },
+  {
+    "decisionId": "DEC-008",
+    "decisionRequired": "Named escalation recipient accounts and coordinator roles",
+    "decisionOwner": "BQQU leadership / system administrator",
+    "status": "REQUIRES_INSTITUTIONAL_DECISION",
+    "implementationConstraint": "Escalation role codes do not identify real recipient accounts."
+  },
+  {
+    "decisionId": "DEC-009",
+    "decisionRequired": "Finance Authority co-signature and external-ledger rule",
+    "decisionOwner": "Finance authority",
+    "status": "REQUIRES_INSTITUTIONAL_DECISION",
+    "implementationConstraint": "Reopening and expenditure review cannot assume a finance approval rule."
+  },
+  {
+    "decisionId": "DEC-010",
+    "decisionRequired": "Official appeal body and final correction-window authorization",
+    "decisionOwner": "BQQU leadership / legal or governance authority",
+    "status": "REQUIRES_INSTITUTIONAL_DECISION",
+    "implementationConstraint": "No appeal body or reopening authority is inferred from draft policy."
+  },
+  {
+    "decisionId": "DEC-011",
+    "decisionRequired": "Pilot department and directorate pilot owners",
+    "decisionOwner": "BQQU leadership",
+    "status": "REQUIRES_INSTITUTIONAL_DECISION",
+    "implementationConstraint": "Required before production pilot and policy activation."
+  }
+]

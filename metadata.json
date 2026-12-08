@@ -1,0 +1,6 @@
+{
+  "name": "BQQU SMART",
+  "description": "Fully offline, single-user, single-device Android institutional agricultural management platform for the Oromia Bureau of Agriculture and Natural Resources (M01–M15, planning, HR, GIS, reporting, and local SQLite data authority).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
